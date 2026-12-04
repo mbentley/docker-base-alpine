@@ -15,18 +15,19 @@ The following is a list of multi-arch (`amd64` & `arm64`) tags for each release.
 | Distro | Base Image | Rebased Image |
 | ------ | ---------- | ------------- |
 | Alpine | `alpine:edge` | `mbentley/alpine:edge` |
-| Alpine | `alpine:latest`<br>`alpine:3.23` | `mbentley/alpine:latest`<br>`mbentley/alpine:3.23` |
+| Alpine | `alpine:latest`<br>`alpine:3.25` | `mbentley/alpine:latest`<br>`mbentley/alpine:3.25` |
+| Alpine | `alpine:3.24` | `mbentley/alpine:3.24` |
+| Alpine | `alpine:3.23` | `mbentley/alpine:3.23` |
 | Alpine | `alpine:3.22` | `mbentley/alpine:3.22` |
-| Alpine | `alpine:3.21` | `mbentley/alpine:3.21` |
-| Alpine | `alpine:3.20` | `mbentley/alpine:3.20` |
 
 ## Archived Tags
 
 | Distro | Base Image | Rebased Image |
 | ------ | ---------- | ------------- |
+| Alpine | `alpine:3.21` | `mbentley/alpine:3.21` |
+| Alpine | `alpine:3.20` | `mbentley/alpine:3.20` |
 | Alpine | `alpine:3.19` | `mbentley/alpine:3.19` |
 | Alpine | `alpine:3.18` | `mbentley/alpine:3.18` |
-| Alpine | `alpine:3.17` | `mbentley/alpine:3.17` |
 | Alpine | `alpine:3.17` | `mbentley/alpine:3.17` |
 | Alpine | `alpine:3.16` | `mbentley/alpine:3.16` |
 | Alpine | `alpine:3.15` | `mbentley/alpine:3.15` |
@@ -40,8 +41,8 @@ The following is a list of multi-arch (`amd64` & `arm64`) tags for each release.
 ### Alpine
 
 ``` bash
-for VERSION in 3.23 3.22 3.21 3.20
+for VERSION in 3.25 3.24 3.23 3.22
 do
-  docker build --pull --build-arg IMAGE_TAG="${VERSION}" -t "mbentley/alpine:${VERSION}" -f Dockerfile.alpine .
+  docker build --pull --build-arg IMAGE_TAG="${VERSION}" -t "mbentley/alpine:${VERSION}" -f Dockerfile .
 done
 ```
